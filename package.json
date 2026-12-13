@@ -1,0 +1,12 @@
+{
+  "name": "nidaa",
+  "version": "1.0.0",
+  "description": "منصة برودكاست ديسكورد بقوائم اشتراك — Discord opt-in broadcast SaaS",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "dev": "node --no-warnings --watch server/index.js"
+  }
+}

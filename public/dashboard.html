@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لوحة التحكم · نداء</title>
+<meta name="theme-color" content="#0b0b10">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="logo" href="/"><span class="logo-mark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>نداء</a>
+    <nav class="side-nav" data-nav></nav>
+    <div class="side-foot">
+      <div class="me" data-me></div>
+      <form method="post" action="/auth/logout"><button class="btn btn-ghost btn-sm btn-block">تسجيل خروج</button></form>
+    </div>
+  </aside>
+
+  <header class="topbar">
+    <a class="logo" href="/"><span class="logo-mark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>نداء</a>
+    <div class="row"><a class="chip accent" href="#billing" data-plan-chip></a><a href="#billing" data-avatar></a></div>
+  </header>
+
+  <main class="main" id="view" tabindex="-1">
+    <div class="grid grid-4"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+  </main>
+
+  <nav class="tabbar" data-tabs></nav>
+</div>
+<div class="toasts" aria-live="polite"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
